@@ -7,6 +7,9 @@ on:
       - main
     paths:
       - "index.html"
+      - "radar.css"
+      - "radar.js"
+      - "atlas.js"
       - "search.mjs"
       - ".github/workflows/phd-radar.yml"
 
@@ -188,7 +191,7 @@ jobs:
         if: always()
         run: |
           mkdir -p _site
-          for f in index.html results.json sources.json; do
+          for f in index.html radar.css radar.js atlas.js results.json sources.json; do
             [ -f "$f" ] && cp "$f" _site/
           done
           node --input-type=module <<'NODE'
