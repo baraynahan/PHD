@@ -167,7 +167,11 @@ jobs:
           # including tracked files changed by line-ending conversion (e.g. atlas.js).
           echo "Resetting non-result working-tree changes before synchronization:"
           git status --short
+          # Force a consistent LF checkout before checking for residual changes.
+          git config core.autocrlf false
+          git config core.eol lf
           git reset --hard HEAD
+          git checkout-index --force -- atlas.js
           git clean -fd
 
           # Fail early with a clear diagnostic if the checkout is not clean.
