@@ -150,38 +150,56 @@ jobs:
             [ -f "$f" ] && git add "$f"
           done
 
+          echo "Working tree before commit:"
+          git status --short
+          git diff --stat
+          git diff --cached --stat
+
           if git diff --cached --quiet; then
-            echo "No changes to commit."
+            echo "No generated result changes to commit."
           else
             git commit -m "Update PhD radar results [skip ci]"
-
-            for attempt in 1 2 3 4 5; do
-              echo "Preparing push (attempt $attempt/5)..."
-              git fetch origin main
-
-              if ! git rebase origin/main; then
-                echo "Rebase conflict detected. Resolving generated result files..."
-                git checkout --theirs results.json notified.json sources.json seen.json universities.json archive.json 2>/dev/null || true
-                for f in results.json notified.json sources.json seen.json universities.json archive.json; do
-                  [ -f "$f" ] && git add "$f"
-                done
-                GIT_EDITOR=true git rebase --continue
-              fi
-
-              if git push origin HEAD:main; then
-                echo "Results pushed successfully."
-                break
-              fi
-
-              if [ "$attempt" -eq 5 ]; then
-                echo "Failed to push after 5 attempts."
-                exit 1
-              fi
-
-              echo "Remote main changed during push; retrying..."
-              sleep 3
-            done
           fi
+
+          # Search scripts may leave unrelated tracked or untracked files behind.
+          # Keep the explicitly staged result commit, but isolate all leftovers
+          # so they cannot block the rebase. The runner is disposable, so the
+          # stash is intentionally not restored.
+          if ! git diff --quiet || ! git diff --cached --quiet || [ -n "$(git ls-files --others --exclude-standard)" ]; then
+            echo "Stashing residual working-tree changes before synchronization:"
+            git status --short
+            git stash push --include-untracked -m "phd-radar-runner-leftovers"
+          fi
+
+          for attempt in 1 2 3 4 5; do
+            echo "Preparing push (attempt $attempt/5)..."
+            git fetch origin main
+
+            if ! git rebase origin/main; then
+              echo "Rebase failed. Current Git state:"
+              git status --short
+              if git rev-parse -q --verify REBASE_HEAD >/dev/null; then
+                echo "A rebase is in progress; aborting rather than discarding generated or remote data."
+                git rebase --abort
+              else
+                echo "Git did not start a rebase; refusing to run rebase --continue."
+              fi
+              exit 1
+            fi
+
+            if git push origin HEAD:main; then
+              echo "Results pushed successfully."
+              break
+            fi
+
+            if [ "$attempt" -eq 5 ]; then
+              echo "Failed to push after 5 attempts."
+              exit 1
+            fi
+
+            echo "Remote main changed during push; retrying..."
+            sleep 3
+          done
 
       - name: Setup GitHub Pages
         if: always()
