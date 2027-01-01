@@ -1,6 +1,6 @@
 * text=auto
 *.mjs text working-tree-encoding=UTF-8
-*.js  text working-tree-encoding=UTF-8 eol=lf
+*.js text eol=lf
 *.json text working-tree-encoding=UTF-8
 *.html text working-tree-encoding=UTF-8
 *.yml text working-tree-encoding=UTF-8
