@@ -12,6 +12,7 @@ on:
       - "atlas.js"
       - "search.mjs"
       - ".github/workflows/phd-radar.yml"
+      - ".gitattributes"
 
   workflow_dispatch:
     inputs:
