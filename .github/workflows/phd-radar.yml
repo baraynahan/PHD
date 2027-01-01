@@ -161,14 +161,19 @@ jobs:
             git commit -m "Update PhD radar results [skip ci]"
           fi
 
-          # Search scripts may leave unrelated tracked or untracked files behind.
-          # Keep the explicitly staged result commit, but isolate all leftovers
-          # so they cannot block the rebase. The runner is disposable, so the
-          # stash is intentionally not restored.
+          # Only the explicitly staged result files belong in the results commit.
+          # This runner is disposable: discard all remaining script side effects,
+          # including tracked files changed by line-ending conversion (e.g. atlas.js).
+          echo "Resetting non-result working-tree changes before synchronization:"
+          git status --short
+          git reset --hard HEAD
+          git clean -fd
+
+          # Fail early with a clear diagnostic if the checkout is not clean.
           if ! git diff --quiet || ! git diff --cached --quiet || [ -n "$(git ls-files --others --exclude-standard)" ]; then
-            echo "Stashing residual working-tree changes before synchronization:"
+            echo "Working tree is still dirty after reset/clean:"
             git status --short
-            git stash push --include-untracked -m "phd-radar-runner-leftovers"
+            exit 1
           fi
 
           for attempt in 1 2 3 4 5; do
