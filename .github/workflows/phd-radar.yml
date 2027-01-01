@@ -172,6 +172,22 @@ jobs:
           git config core.eol lf
           git reset --hard HEAD
           git checkout-index --force -- atlas.js
+
+          # The only expected residual difference in atlas.js is line-ending conversion.
+          # Normalize it into the index, but refuse any real source-code change.
+          if git diff --ignore-space-at-eol --quiet HEAD -- atlas.js; then
+            git add --renormalize -- atlas.js
+            if ! git diff --cached --quiet HEAD -- atlas.js; then
+              echo "atlas.js differs from HEAD beyond line-ending normalization:"
+              git diff --cached -- atlas.js
+              exit 1
+            fi
+          else
+            echo "atlas.js contains a non-line-ending change; refusing to discard it:"
+            git diff -- atlas.js
+            exit 1
+          fi
+
           git clean -fd
 
           # Fail early with a clear diagnostic if the checkout is not clean.
