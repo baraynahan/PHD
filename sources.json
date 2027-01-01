@@ -1,5 +1,6 @@
 {
-  "searched_at": "2026-12-26T11:17:54.898Z",
+  "run_id": "d049a681-47c9-4a2c-90d5-9304e8d8803f",
+  "searched_at": "2027-01-01T00:39:19.356Z",
   "budgets": {
     "MAX_PAGES": 120,
     "TIER3_MAX_PAGES": 40,
@@ -36,406 +37,745 @@
       "model": "openai/gpt-oss-120b (search: Tavily 1)",
       "status": "ok",
       "error": "",
-      "returned": 7,
-      "valid": 1,
-      "detail": "92 pages read, 21 sent to AI",
-      "sources": 92,
+      "returned": 12,
+      "valid": 8,
+      "detail": "140 pages read, 30 sent to AI",
+      "sources": 140,
       "stats": {
-        "hits_total": 278,
-        "backlog_requeued": 2,
-        "pages_read": 92,
+        "search_providers": [
+          "Tavily 1"
+        ],
+        "hits_total": 287,
+        "backlog_requeued": 1,
+        "pages_read": 140,
         "fetch_skipped": {
-          "clearly expired deadline": 19,
-          "not a specific doctoral vacancy page": 165,
-          "HTTP 403 / text/html; charset=UTF-8": 1
+          "not a specific doctoral vacancy page": 126,
+          "clearly expired deadline": 16
         },
         "skipped_recently_failed": 0,
-        "pages_from_search_text": 114,
+        "pages_from_search_text": 125,
         "fetch_circuit_skips": 0,
-        "duplicates_skipped": 1,
-        "already_reviewed_skipped": 26,
-        "prescreen_off_theme": 44,
-        "sent_to_ai": 21,
-        "queued_for_next_run": 0,
-        "extraction_batches": 6,
+        "duplicates_skipped": 2,
+        "already_reviewed_skipped": 31,
+        "prescreen_off_theme": 67,
+        "sent_to_ai": 30,
+        "queued_for_next_run": 10,
+        "review_providers": [
+          "Groq"
+        ],
+        "extraction_batches": 8,
         "batches_failed": 0,
         "empty_batches": 2,
-        "ai_returned": 7,
+        "ai_returned": 12,
         "rejected": {
-          "passes": 1,
-          "score 19 is below 50": 1,
-          "score 41 is below 50": 2,
-          "score 24 is below 50": 1,
-          "score 10 is below 50": 1,
-          "score 15 is below 50": 1
+          "score 48 is below 50": 1,
+          "passes": 8,
+          "score 19 is below 50": 3
         }
       }
     }
   ],
   "sources": [
     {
-      "title": "441 PhD positions - Academic Positions",
-      "url": "https://academicpositions.com/gb/jobs/position/phd?page=15"
+      "title": "Job finden - Academic Positions",
+      "url": "https://academicpositions.com/ch/find-jobs?fields%5B0%5D=environmental-economics&fields%5B1%5D=business-administration&fields%5B2%5D=entrepreneurial-economics&fields%5B3%5D=management-economics&fields%5B4%5D=business-economics-economics&fields%5B5%5D=economics&page=1&positions%5B0%5D=phd",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "EPSRC – Unilever Industrial Doctoral Landscape Award studentship: 'Molecular Mechanisms of UV-Induced Damage in Human Hair Fibre: from Degradation Pathways to Repair Strategies'. at King’s College London on FindAPhD.com",
-      "url": "https://www.findaphd.com/phds/project/epsrc-unilever-industrial-doctoral-landscape-award-studentship-molecular-mechanisms-of-uv-induced-damage-in-human-hair-fibre-from-degradation-pathways-to-repair-strategies?p204326="
+      "title": "181 Mathematics jobs - Academic Positions",
+      "url": "https://academicpositions.com/gb/jobs/field/mathematics?page=4&rs=LIEUY2b1lKWl",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "How does consumption become circular in a linear world? A new doctoral thesis shows opportunities and obstacles. | Department of Service Studies",
-      "url": "https://www.ses.lu.se/en/article/how-does-consumption-become-circular-linear-world-new-doctoral-thesis-shows-opportunities-and"
+      "title": "100 Social Science jobs - Academic Positions",
+      "url": "https://academicpositions.com/gb/jobs/field/social-science?page=2&rs=QRWWN1m6UXbo",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "National PhD courses – Department of Human Geography – Uppsala University",
-      "url": "https://www.uu.se/en/department/human-geography/study/phd-studies/national-phd-courses"
+      "title": "413 PhD-Positionen - Academic Positions",
+      "url": "https://academicpositions.com/at/jobs/position/phd?page=3&rs=8FDvOayJiviS",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "PhD Studies – Department of Human Geography – Uppsala University",
-      "url": "https://www.uu.se/en/department/human-geography/study/phd-studies"
+      "title": "The Oslo School of Architecture and Design (AHO)",
+      "url": "https://www.jobbnorge.no/en/available-jobs/joblisting/pdf/312858",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Incumbent firms both hinder and accelerate the sustainability transition – doctoral dissertation dismantles black-and-white thinking | University of Vaasa",
-      "url": "https://www.uwasa.fi/en/newshub/news/incumbent-firms-both-hinder-and-accelerate-sustainability-transition-doctoral-dissertation"
-    },
-    {
-      "title": "Sweden – PhD Position in Circular Economy Policy at Lund University - PhDFinder",
-      "url": "https://phdfinder.com/2026/12/04/sweden-phd-position-in-circular-economy-policy-at-lund-university"
-    },
-    {
-      "title": "Data Science PhD | Distributed Collective | TU Dresden | PhD Find",
-      "url": "https://www.phdfind.com/en/projects/4111"
-    },
-    {
-      "title": "Germany's Structured PhD Funding Compared: DFG, Max Planck, Helmholtz, and Leibniz (2026) | GradScoutFunding",
-      "url": "https://gradscoutfunding.com/blog/germany-structured-phd-funding-compared"
-    },
-    {
-      "title": "Stellenangebote der ETH Z&uuml;rich",
-      "url": "https://jobs.ethz.ch/site/index"
-    },
-    {
-      "title": "PhD scholarship in Integrated Sustainability Screening for Early-Stage Technology Development under Uncertainty - DTU Construct - Jobportal.dk",
-      "url": "https://jobportal.dk/job/phd-scholarship-in-integrated-sustainability-screening-for-early-stage-technology-development-under-uncertainty-dtu-construct"
-    },
-    {
-      "title": "Center for Grundskoleforskning understøtter forskeruddannelse (ph.d.) rettet mod grundskolen",
-      "url": "https://www.sdu.dk/da/om-sdu/institutter-centre/idmu/nyt_hum/cfg-phd-stipendiat"
-    },
-    {
-      "title": "En eller flere Ph.d. stipendiater i design, evaluering og implementering af AI-baseret beslutningsstøtte - Jobportal.dk",
-      "url": "https://jobportal.dk/job/en-eller-flere-ph-d-stipendiater-i-design-evaluering-og-implementering-af-ai-baseret-beslutningsstoette"
-    },
-    {
-      "title": "Stipendiat i informasjonssystemer – digitalisering, samarbeid, samfunnssikkerhet og beredskap",
-      "url": "https://stilling.forskning.no/agder-stipendiat-universitetet-i-agder/stipendiat-i-informasjonssystemer-digitalisering-samarbeid-samfunnssikkerhet-og-beredskap/2754767"
+      "title": "11 Artificial Intelligence jobs at KU Leuven - Academic Positions",
+      "url": "https://www.recruit.academicpositions.com/jobs/employer/ku-leuven/field/artificial-intelligence",
+      "search_provider": "Tavily 1"
     },
     {
       "title": "PhD Research Fellowship - Academic Positions",
-      "url": "https://academicpositions.com/ad/oslo-school-of-architecture-and-design-aho/2026/phd-research-fellowship/256040"
+      "url": "https://academicpositions.com/ad/oslo-school-of-architecture-and-design-aho/2026/phd-research-fellowship/256145",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Nordic PhD Funding: How PhDs Are Paid in Norway, Sweden",
-      "url": "https://phdatlas.me/guides/nordic-phd-funding-norway-sweden-denmark"
+      "title": "Information about the doctoral thesis of PhD candidate Duong Thi Loan: Factors influencing the green consumption behavior of tourists visiting Ho Chi Minh City.",
+      "url": "https://ussh.vnu.edu.vn/eng/dao-tao/luan-an/thong-tin-ve-luan-an-tien-si-cua-ncs-duong-thi-loan-24262.html",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "En kvinnelig student fra Polyteknisk universitet mottok et stipend i ni sammenhengende semestre og skal snart reise til Frankrike for å ta en doktorgrad.",
-      "url": "https://www.vietnam.vn/no/nu-sinh-vien-truong-dh-bach-khoa-nhan-hoc-bong-9-hoc-ky-lien-tiep-sap-sang-phap-hoc-tien-si"
+      "title": "GPSS and AORI Doctoral Students Publish Perspective on Liminality and Degrowth Transitions [supported by GSFS Student Creation Project Support Program] ｜News｜Information｜Graduate School of Frontier Sciences, The University of Tokyo",
+      "url": "https://www.k.u-tokyo.ac.jp/en/information/category/news/0030797.html",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Open job: Doctoral Researcher (Software Engineering, DataOps and MLOps) / Väitöskirjatutkija (ohjelmistotuotanto, DataOps ja MLOps) - Tampereen yliopisto",
-      "url": "https://laura.fi/en/vacancies/tampereen-yliopisto/doctoral-researcher-software-engineering-dataops-and-mlops-vaitoskirjatutkija-ohjelmistotuotanto-dataops-ja-mlops/3944042"
+      "title": "Circular Textile Supply Chains PhD | Coordination | IQS | PhD Find",
+      "url": "https://www.phdfind.com/en/projects/4308",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "59 työpaikkailmoitusta tehtävätyypille Tohtorikoulutettava kohteessa Sveitsi - Academic Positions",
-      "url": "https://academicpositions.com/fi/ad/university-neuchatel/2026/assistant-e-doctorant-e-75/254715"
+      "title": "Law and Political Economy PhD | Erasmus University | PhD Find",
+      "url": "https://www.phdfind.com/en/projects/4056",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Media and Cultural Studies - PhD | Owlindex",
-      "url": "https://www.owlindex.com/service-explorer/phd-explorer/details/313546d2-fb61-46a6-a794-c74d35ee3d1b?service_page=2&category-drop=385a5bea-8170-4e26-8fd2-a654f3c92817"
+      "title": "Integral University Lucknow Ph.D Political Science: Fees 2027, Course Duration, Dates, Eligibility",
+      "url": "https://collegedunia.com/university/25950-integral-university-lucknow/phd-political-science-22612",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Tohtorikoulutuspilotti | Aalto-yliopisto",
-      "url": "https://www.aalto.fi/fi/tohtoripilotti"
+      "title": "Choosing a phd in public policy programs: What You Need to Know",
+      "url": "https://phdinmanagement.org/phd-in-public-policy-programs",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Lapin yliopiston tutkimusyhteisöjen tohtorikoulutuspaikat kiinnostivat laajasti – yhdeksän nuorempaa tutkijaa valittu - Lapin yliopisto",
-      "url": "https://ulapland.fi/lapin-yliopiston-tutkimusyhteisojen-tohtorikoulutuspaikat-kiinnostivat-laajasti-yhdeksan-nuorempaa-tutkijaa-valittu"
+      "title": "PhD Position Algorithmic Control for Adaptive Power Grids Job Details | TU Delft",
+      "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Algorithmic-Control-for-Adaptive-Power-Grids-2628-CD/1379439857",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "377 työpaikkailmoitusta tohtorikoulutettaville - Academic Positions",
-      "url": "https://academicpositions.com/fi/jobs/position/phd?page=3&rs=Grd4zYNkiZvi&sort=closing&locale=en"
+      "title": "PhD Position Multi-Agent Systems for Human-Building Coordination Job Details | TU Delft",
+      "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Multi-Agent-Systems-for-Human-Building-Coordination-2628-CD/1379623057",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Aalto PhD Business, Economics & Finance 2027 | Deadline 5 Jan",
-      "url": "https://primstudyabroad.com/aalto-phd-business-economics-finance-2027"
+      "title": "Two PhD Positions Cyber Security of Digital Substations for Power Grids Using AI Job Details | TU Delft",
+      "url": "https://careers.tudelft.nl/job/Delft-Two-PhD-Positions-Cyber-Security-of-Digital-Substations-for-Power-Grids-Using-AI-2628-CD/1380173557",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "In cerca di idee | Dottorato di Ricerca honoris causa a Giovanni Ferrero, conferito dall’Università IULM di Milano",
-      "url": "https://gabrielecaramellino.nova100.ilsole24ore.com/2026/12/17/dottorato-di-ricerca-honoris-causa-a-giovanni-ferrero-conferito-dalluniversita-iulm-di-milano"
+      "title": "Rob Bemthuis receives Visser-Stokhuijzen Voucher | Pervasive Systems group | University of Twente",
+      "url": "https://www.utwente.nl/en/eemcs/ps/news/2026/12/1314150/rob-bemthuis-receives-visser-stokhuijzen-voucher",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Dottorati di ricerca - Università degli Studi di Perugia",
-      "url": "https://www.unipg.it/didattica/percorsi-post-laurea/dottorati-di-ricerca"
+      "title": "PhD: Valorising agricultural crop side streams into consumer foods | WUR",
+      "url": "https://www.wur.nl/en/vacancy/phd-valorising-agricultural-crop-side-streams-consumer-foods",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Dottorati di ricerca | UniGe | Università di Genova",
-      "url": "https://unige.it/dottorati-di-ricerca"
+      "title": "PhD on Fungal transformation of oilseed press cakes into consumer foods | WUR",
+      "url": "https://www.wur.nl/en/vacancy/phd-fungal-transformation-oilseed-press-cakes-consumer-foods",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Thèses de doctorat | Département SFL | Mines Saint-Étienne",
-      "url": "https://www.mines-stetienne.fr/recherche/departements-cmp/sciences-de-la-fabrication-et-logistique-sfl/theses-de-doctorat"
+      "title": "PhD in Sustainable Protein Fractionation | WUR",
+      "url": "https://www.wur.nl/en/vacancy/phd-sustainable-protein-fractionation",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Doctoral contract (contrat doctoral) — the main PhD funding route — France Scholarship Guide (2027/2028) | MirrorPrep",
-      "url": "https://mirrorprep.com/scholarships/france/contrat-doctoral-phd"
+      "title": "Salaire doctorant 2026 : minimum du contrat doctoral et de la CIFRE, heures d'enseignement et rappel de salaire",
+      "url": "https://kohenavocats.com/salaire-doctorant-2026-contrat-doctoral-cifre-minimum-enseignement-rappel-salaire",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Cofund SEED : IMT Atlantique lance une nouvelle formation doctorale",
-      "url": "https://www.imt-atlantique.fr/fr/actualites/cofund-seed-formation-doctorale"
+      "title": "Universit&eacute; Sorbonne Nouvelle - Paris 3 - Appel � candidature 2027 aux contrats doctoraux de l'ED 661",
+      "url": "https://www.sorbonne-nouvelle.fr/appel-a-candidature-2027-aux-contrats-doctoraux-de-l-ed-661-434077.kjsp?RH=1265036911855",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Le collège doctoral | Université PSL",
-      "url": "https://www.psl.eu/recherche-et-innovation/recherche/le-college-doctoral"
+      "title": "Contrat CIFRE : tout savoir sur ce dispositif de thèse en entreprise",
+      "url": "https://etudes-superieures.pagesjaunes.fr/astuce/voir/754621/contrat-cifre",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "POST-DOCTORANT(E) CONCEPTION D’UNE MÉTHODOLOGIE POUR LA RÉCUPÉRATION DE CHALEUR DES EAUX DES STATIONS DE RELEVAGE DES MINES ET SON INTÉGRATION SYSTÈME PAR GÉOTHERMIE TRÈS BASSE ÉNERGIE DANS UN RÉSEAU DE CHALEUR (CORONS) CDD 18 MOIS À IMT NORD EUROPE (H/F) - INSTITUT MINES-TÉLÉCOM - Engagement Jeunes",
-      "url": "https://www.engagement-jeunes.com/fr/detail-offre/40427580/cdd-institut-mines-telecom-post-doctorant-e-conception-d-une-methodologie-pour-la-recuperation-de-chaleur-des-eaux-des-stations-de-relevage-des-mines-et-son-integration-systeme-par-geothermie-tres-basse-energie-dans-un-reseau-de-chaleur-corons-cdd-18-mois-a-imt-nord-europe-h-f.html"
+      "title": "Fully Funded PhD on Digital Capital and the UK Net-Zero Transition at - Researchersjob",
+      "url": "https://researchersjob.com/phd-digital-capital-net-zero-transition-imperial-college-london",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Edition spéciale consacrée au doctorat en sciences humaines et sociales - UMR CNRS 5319 Passages",
-      "url": "https://www.passages.cnrs.fr/ub-sciences-humaines-et-sociales"
+      "title": "TERRA-MED PhD Scholarship 2027: 33 Fully Funded Positions in France & Spain - Global Study Scholarships",
+      "url": "https://gsscholarships.com/terra-med-phd-scholarship-2027-33-fully-funded-positions-in-france-spain",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Contrat doctoral : salaire 2026 et financements de thèse",
-      "url": "https://doctoratdonut.com/contrat-doctoral-financer-sa-these"
+      "title": "Fully Funded PhD Position in Soil Microbial Ecology and Carbon Cycle Modelling at Wageningen University & Research, Netherlands (2027)",
+      "url": "https://www.scholarshipsafari.com/2026/12/fully-funded-phd-position-in-soil.html",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Annuaire Nantes Université - Ulysse Pedreira-Segade",
-      "url": "https://www.univ-nantes.fr/ulysse-pedreira-segade"
+      "title": "Fully Funded PhD Studentships at University of Galway 2027 - Zozotee",
+      "url": "https://zozotee.com/fully-funded-phd-studentships-university-galway-2027",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Ecological Remote Sensing PhD | Long-term health | PhD Find",
-      "url": "https://www.phdfind.com/en/projects/3763"
+      "title": "Funded vs Unfunded PhD: What \"Fully Funded\" Really Covers | Grad Profiles",
+      "url": "https://www.gradprofiles.com/guides/funded-vs-unfunded-phd.html",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Parcours doctoral - Thèses - HDR: UMR 8026",
-      "url": "https://ceraps.univ-lille.fr/formations/parcours-doctoral-theses-hdr"
+      "title": "464 PhD positions - Academic Positions",
+      "url": "https://academicpositions.com/no/jobs/position/PhD?rs=pVbQnZRmF07g&sort=closing&page=13&locale=en",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "PhD position in modelling climate resilience and land-use change in Europe — Vrije Universiteit Amsterdam (VU) — AcademicTransfer",
+      "url": "https://www.academictransfer.com/en/jobs/366202/phd-position-in-modelling-climate-resilience-and-land-use-change-in-europe",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "20 PhD jobs in Environmental Science - Academic Positions",
+      "url": "https://www.recruit.academicpositions.com/jobs/position/phd/field/environmental-science",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "470 PhD positions - Academic Positions",
+      "url": "https://academicpositions.com/fi/jobs/position/phd?page=10&rs=aDHrW4OgwCPd&locale=en",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "452 PhD positions - Academic Positions",
+      "url": "https://academicpositions.com/gb/jobs/position/phd?rs=PHOef57NiI3W&sort=closing&page=5",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "AHCLC1248 Post-Doctoral Research and Innovation Associate in Metascience - Jobs at the University of Leeds",
+      "url": "https://jobs.leeds.ac.uk/vacancy.aspx?ref=AHCLC1248",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Edinburgh Doctoral College Scholarships | | Career Flora",
+      "url": "https://careerflora.com/post/edinburgh-doctoral-college-scholarships-2027-2028-phd",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "VCU Approves Cancer Biology Ph.D. Program in Richmond | Wisevoter",
+      "url": "https://wisevoter.com/world/us/va/richmond/2026/12/02/vcu-approves-cancer-biology-phd-program",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "European Central Bank Economist Graduate Programme 2027: PhD Economists Can Earn €4,982 Net Monthly In Frankfurt, Germany - Opportunity For Africa",
+      "url": "https://opportunityforafrica.org/education/fellowships/european-central-bank-economist-graduate-programme-2027-phd-economists-can-earn-e4982-net-monthly-in-frankfurt-germany",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "PhD in Designing Ultra-high Temperature Ceramic (UHTC) and its Composites for Thermal Management — Delft University of Technology (TU Delft) — AcademicTransfer",
+      "url": "https://www.academictransfer.com/en/jobs/366595/phd-in-designing-ultra-high-temperature-ceramic-uhtc-and-its-composites-for-thermal-management",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "387 PhD positions - Academic Positions",
+      "url": "https://academicpositions.com/fr/jobs/position/phd?page=5&rs=nsHcAPDOE05u&sort=relevance&locale=en",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Post-Doc in Atmospheric Science — SRON — AcademicTransfer",
+      "url": "https://www.academictransfer.com/en/jobs/364787/post-doc-in-atmospheric-science",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Doctoral Researcher: Battery Storage in Electricity Markets (w/m/d) Wiss2612-09 | Economics of Energy & Sustainability Group - Academic Positions",
+      "url": "https://academicpositions.com/es/ad/university-of-cologne/2026/doctoral-researcher-battery-storage-in-electricity-markets-wmd-wiss2612-09-economics-of-energy-sustainability-group/256591",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Una Europa Summer School 2026 for doctoral researchers: Sustainablity for All | Una Europa",
+      "url": "https://www.una-europa.eu/calendar/una-europa-summer-school-2026-sustainability-for-all",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Applications Open for 2023 UNU-IAS Master’s and Doctoral Programmes | United Nations University",
+      "url": "https://unu.edu/announcement/applications-open-2023-unu-ias-masters-and-doctoral-programmes",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "UNU-IAS Scholarships 2027 in Japan: MSc and PhD Programmes in Sustainability",
+      "url": "https://www.talk2samafrica.com/unu-ias-scholarships-2027-in-japan-msc-and-phd-programmes-in-sustainability",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "PhD in Sustainability Science: Climate Justice and Residual Emissions - World Wide",
+      "url": "https://world-wide.org/job/phd-sustainability-science-climate-wt0drswb",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "PhD: Valorising agricultural crop side streams into consumer foods — Wageningen University & Research — AcademicTransfer",
+      "url": "https://www.academictransfer.com/en/jobs/366337/phd-valorising-agricultural-crop-side-streams-into-consumer-foods",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "PhD Candidate-Hydrogen and Industrial Decarbonization Pathways",
+      "url": "https://www.jobbnorge.no/en/available-jobs/joblisting/pdf/311174",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "PhD Position: Environmental Sustainability Assessment for Healthcare — Radboud University — AcademicTransfer",
+      "url": "https://www.academictransfer.com/en/jobs/365751/phd-position-environmental-sustainability-assessment-for-healthcare",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "PhD Stipend in India 2026-27: Amount, Eligibility & Documents",
+      "url": "https://www.aimlay.com/phd-stipend",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "KAUST Fellowship 2027: Fully Funded MS and PhD · Scholars",
+      "url": "https://scholars.app/kaust-graduate-fellowship-fall-2027-ms-phd",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Research councils UK: the seven councils and PhD funding",
+      "url": "https://www.discoverphds.com/advice/funding/uk-research-councils",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Queen’s University Belfast PhD Scholarships 2027 | Fully Funded UK",
+      "url": "https://townflex.com/queens-university-belfast-phd-scholarships-2027",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Europe: 15 Fully Funded PhD Positions under the MSCA GLASS-CARE Doctoral Network | EURAXESS",
+      "url": "https://euraxess.ec.europa.eu/worldwide/india/news/europe-15-fully-funded-phd-positions-under-msca-glass-care-doctoral-network",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Europe: 14 Fully Funded PhD Positions in Cancer Research under the dIscOverNET MSCA Doctoral Network | EURAXESS",
+      "url": "https://euraxess.ec.europa.eu/worldwide/india/news/europe-14-fully-funded-phd-positions-cancer-research-under-discovernet-msca",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Europe: 13 Funded PhD Positions in the MSCA Doctoral Network NEUROMAGIC | EURAXESS",
+      "url": "https://euraxess.ec.europa.eu/worldwide/india/news/europe-13-funded-phd-positions-msca-doctoral-network-neuromagic",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Doctoral (PhD) student position in adipocyte RNA biology - Academic Positions",
+      "url": "https://academicpositions.com/ad/karolinska-institutet/2026/doctoral-phd-student-position-in-adipocyte-rna-biology/256119",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "PhD position in functional precision medicine - Academic Positions",
+      "url": "https://academicpositions.com/ad/karolinska-institutet/2026/phd-position-in-functional-precision-medicine/256143",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Fully Funded PhD Studentships 2027, Queen’s University Belfast - Zozotee",
+      "url": "https://zozotee.com/qub-fully-funded-phd-studentships-2027",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "125 Cell Biology jobs - Academic Positions",
+      "url": "https://academicpositions.com/no/jobs/field/cell-biology?page=1&rs=5A82ZVBurzuH&locale=en",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "PhD position - Biotech Jobs",
+      "url": "https://jobs.biopatrika.com/job/phd-position-5",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Hunter Pro : 1-Year Pass | PhD Hunter",
+      "url": "https://phdhunter.org/products/hunter-pro-annual",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "IMPRS PhD Position 2027 in Germany | Fully Funded",
+      "url": "https://scholarshipunion.com/imprs-phd-position-2027-germany",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Fully Funded PhD Position in Robust Power Grids at KTH – Sweden | PhDFinder",
+      "url": "https://phdfinder.com/2026/12/03/sweden-fully-funded-phd-position-in-robust-power-grids-at-kth",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Fully Funded PhD Scholarships in the UK for 2027: Universities, Benefits and Application Guide - Financial Slot HQ",
+      "url": "https://financialslot.com/fully-funded-phd-scholarships-in-the-uk-for-2027-universities-benefits-and-application-guide",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "29 PhD jobs in Chemical Engineering - Academic Positions",
+      "url": "https://academicpositions.com/fi/jobs/position/phd/field/chemical-engineering-engineering?rs=GTsKI8QLxx7R&page=1&locale=en",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Doctoral fellow - Department of Electromechanical, Systems and Metal Engineering - Academic Positions",
+      "url": "https://academicpositions.com/at/ad/ghent-university/2026/doctoral-fellow-department-of-electromechanical-systems-and-metal-engineering/256157",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "EPSRC – Unilever Industrial Doctoral Landscape Award studentship: ‘Towards Predictive Design of Self-Assembled Polymer–Surfactant Systems: Linking Composition, Microstructure and Performance’. at King’s College London on FindAPhD.com",
+      "url": "https://www.findaphd.com/phds/project/epsrc-unilever-industrial-doctoral-landscape-award-studentship-towards-predictive-design-of-self-assembled-polymer-surfactant-systems-linking-composition-microstructure-and-performance?p204325=",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "413 PhD positions - Academic Positions",
+      "url": "https://academicpositions.com/gb/jobs/position/phd?rs=6cDFGUfQmwXR&page=7",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Europe: 11 PhD Positions in Targeted Protein Degradation under the MSCA ProofReading Doctoral Network | EURAXESS",
+      "url": "https://euraxess.ec.europa.eu/worldwide/india/news/europe-11-phd-positions-targeted-protein-degradation-under-msca-proofreading",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Spatial Design PhD | Shared Community | University of Bergen | PhD Find",
+      "url": "https://www.phdfind.com/en/projects/4397",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Upcoming PhD thesis defence on Business Models for Sustainable Consumption | The International Institute for Industrial Environmental Economics",
+      "url": "https://www.iiiee.lu.se/article/upcoming-phd-thesis-defence-business-models-sustainable-consumption",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Synopsis Plagiarism Check Before PhD Submission | IJCRT",
+      "url": "https://ijcrt.org/blog_jw/synopsis-plagiarism-check.html",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "494 PhD positions - Academic Positions",
+      "url": "https://academicpositions.com/jobs/position/phd?page=9&rs=AO3HjPihUrsz",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "PhD Candidate in Machine Learning Approaches to Conservation Condition Needs of Historic Buildings",
+      "url": "https://www.jobbnorge.no/en/available-jobs/joblisting/pdf/311283",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "412 PhD positions - Academic Positions",
+      "url": "https://academicpositions.com/ch/jobs/position/phd?rs=wItK36s8BPgq&page=7&locale=en",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "458 PhD positions - Academic Positions",
+      "url": "https://academicpositions.com/at/jobs/position/phd?page=4&rs=V9yseCnhdnhz&locale=en",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "513 Engineering jobs - Academic Positions",
+      "url": "https://academicpositions.com/gb/jobs/field/engineering?page=6&rs=6cpApZiJENtV",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Graduate SCARLET Fellowship Program | College of Engineering",
+      "url": "https://engineering.osu.edu/graduate/graduate-students/graduate-scarlet-fellowship-program",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "EPSRC PhD studentships: how they work | PhD Funding Atlas",
+      "url": "https://phdfundingatlas.com/funders/epsrc",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "King’s College London British Library PhD 2027 Studentship",
+      "url": "https://collegedunia.com/uk/article/c-836-kings-college-london-british-library-fully-funded-phd-studentship-on-ai-and-historical-maps-open-to-overseas-students",
+      "search_provider": "Tavily 1"
     },
     {
       "title": "11 trabajos en Arquitectura y Diseño en Suiza - Academic Positions",
-      "url": "https://academicpositions.com/es/jobs/field/design-mf/country/switzerland"
+      "url": "https://academicpositions.com/es/jobs/field/design-mf/country/switzerland",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "PhD Position in Circular Economy Policy at Lund University – Sweden | PhDFinder",
+      "url": "https://phdfinder.com/2026/12/04/sweden-phd-position-in-circular-economy-policy-at-lund-university",
+      "search_provider": "Tavily 1"
     },
     {
       "title": "Doctoral student in product policies and circular economy",
-      "url": "https://lu.varbi.com/en/what:job/jobID:997539"
+      "url": "https://lu.varbi.com/en/what:job/jobID:997539",
+      "search_provider": "Tavily 1"
     },
     {
       "title": "Doctoral Position in Housing, Urban Politics, and Public Policy @ Immigration Policy Lab | Fast Forward Job Board",
-      "url": "https://jobs.ffwd.org/companies/immigration-policy-lab/jobs/102720880-doctoral-position-in-housing-urban-politics-and-public-policy"
+      "url": "https://jobs.ffwd.org/companies/immigration-policy-lab/jobs/102720880-doctoral-position-in-housing-urban-politics-and-public-policy",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "sustainability PhD Projects, Programmes & Scholarships - 714 PhDs Listed",
+      "url": "https://www.findaphd.com/phds?Keywords=sustainability",
+      "search_provider": "Tavily 1"
     },
     {
       "title": "Doctoral student in innovation and transition studies with a focus on the political dynamics of multi-system interactions - Academic Positions",
-      "url": "https://academicpositions.com/ad/chalmers-university-of-technology/2026/doctoral-student-in-innovation-and-transition-studies-with-a-focus-on-the-political-dynamics-of-multi-system-interactions/256064"
+      "url": "https://academicpositions.com/ad/chalmers-university-of-technology/2026/doctoral-student-in-innovation-and-transition-studies-with-a-focus-on-the-political-dynamics-of-multi-system-interactions/256064",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "PhD in Sustainability science",
-      "url": "https://lu.varbi.com/en/what:job/jobID:990917"
+      "title": "Doctoral student in product policies and circular economy at Lund University | SusanHub",
+      "url": "https://susanhub.com/jobs/4pgDkR2TLKmE4lOYeqGD",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "PhD Research Fellow in Economics - Academic Positions",
-      "url": "https://academicpositions.com/ad/university-of-agder-uia/2026/phd-research-fellow-in-economics/255344"
+      "title": "PhD Position Critical Raw Materials, Energy Law and the Green Transition — Erasmus University Rotterdam (EUR) — AcademicTransfer",
+      "url": "https://www.academictransfer.com/en/jobs/366455/phd-position-critical-raw-materials-energy-law-and-the-green-transition",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "NMH | Å være stipendiat",
-      "url": "https://ansatt.nmh.no/forskning/phd-stipendiater/stipendiatliv-vit"
+      "title": "3 PhD Positions – The Law of Economic Statecraft in the EU (ERC Project) — Erasmus University Rotterdam (EUR) — AcademicTransfer",
+      "url": "https://www.academictransfer.com/en/jobs/366442/3-phd-positions-the-law-of-economic-statecraft-in-the-eu-erc-project",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "PhD: Governing just energy transitions in Africa's peri-urban settlements — Utrecht University — AcademicTransfer",
+      "url": "https://www.academictransfer.com/en/jobs/366241/phd-governing-just-energy-transitions-in-africas-peri-urban-settlements",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "PhD Candidate Development of Humin Based Recyclable Networks — Maastricht University (UM) — AcademicTransfer",
+      "url": "https://www.academictransfer.com/en/jobs/363202/phd-candidate-development-of-humin-based-recyclable-networks",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "EPSRC – Unilever Industrial Doctoral Landscape Award studentship: 'Molecular Mechanisms of UV-Induced Damage in Human Hair Fibre: from Degradation Pathways to Repair Strategies'. at King’s College London on FindAPhD.com",
+      "url": "https://www.findaphd.com/phds/project/epsrc-unilever-industrial-doctoral-landscape-award-studentship-molecular-mechanisms-of-uv-induced-damage-in-human-hair-fibre-from-degradation-pathways-to-repair-strategies?p204326=",
+      "search_provider": "Tavily 1"
     },
     {
       "title": "12 Architecture jobs in Switzerland - Academic Positions",
-      "url": "https://academicpositions.com/gb/jobs/field/architecture/country/switzerland"
-    },
-    {
-      "title": "Meet the Researchers at the Royal Danish Academy | Royal Danish Academy",
-      "url": "https://royaldanishacademy.com/en/researchers-royal-danish-academy"
-    },
-    {
-      "title": "Doctoral Researcher (f/m/d) - Universität Heidelberg | academics.com",
-      "url": "https://www.academics.com/jobs/doctoral-researcher-f-m-d-universitaet-heidelberg-1112954"
-    },
-    {
-      "title": "Industrial doctorates in Italy: a regional analysis of specializations and innovation capacities | Scientometrics | Springer Nature Link",
-      "url": "https://link.springer.com/article/10.1007/s11192-026-05896-4"
-    },
-    {
-      "title": "Project at Cranfield University: Harnessing Fungal Biology to Design Sustainable Food Packaging at University of Reading on FindAPhD.com",
-      "url": "https://www.findaphd.com/phds/project/project-at-cranfield-university-harnessing-fungal-biology-to-design-sustainable-food-packaging?p204042="
-    },
-    {
-      "title": "PhD student “Integrated modelling and participatory design for farmer-centred agrivoltaic systems” - Academic Positions",
-      "url": "https://academicpositions.com/ad/hasselt-university/2026/phd-student-integrated-modelling-and-participatory-design-for-farmer-centred-agrivoltaic-systems/255826"
+      "url": "https://academicpositions.com/gb/jobs/field/architecture/country/switzerland",
+      "search_provider": "Tavily 1"
     },
     {
       "title": "7 Sociology jobs in Switzerland - Academic Positions",
-      "url": "https://academicpositions.com/gb/jobs/field/sociology/country/switzerland"
+      "url": "https://academicpositions.com/gb/jobs/field/sociology/country/switzerland",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "PhD position: ‘Action research into learning about knowledge in policy practice’ — Vrije Universiteit Amsterdam (VU) — AcademicTransfer",
+      "url": "https://www.academictransfer.com/en/jobs/365664/phd-position-action-research-into-learning-about-knowledge-in-policy-practice",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Doctoral Researcher (f/m/d) - Universität Heidelberg | academics.com",
+      "url": "https://www.academics.com/jobs/doctoral-researcher-f-m-d-universitaet-heidelberg-1112954",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Germany's Structured PhD Funding Compared: DFG, Max Planck, Helmholtz, and Leibniz (2026) | GradScoutFunding",
+      "url": "https://gradscoutfunding.com/blog/germany-structured-phd-funding-compared",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Le collège doctoral | Université PSL",
+      "url": "https://www.psl.eu/recherche-et-innovation/recherche/le-college-doctoral",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "441 PhD positions - Academic Positions",
+      "url": "https://academicpositions.com/gb/jobs/position/phd?page=15",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "How does consumption become circular in a linear world? A new doctoral thesis shows opportunities and obstacles. | Department of Service Studies",
+      "url": "https://www.ses.lu.se/en/article/how-does-consumption-become-circular-linear-world-new-doctoral-thesis-shows-opportunities-and",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "National PhD courses – Department of Human Geography – Uppsala University",
+      "url": "https://www.uu.se/en/department/human-geography/study/phd-studies/national-phd-courses",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "PhD programmes of the department - VU Amsterdam",
+      "url": "https://vu.nl/en/about-vu/research-institutes/institute-for-environmental-studies-ivm/more-about/phd-programmes-of-the-departments-ivm",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "PhD in Sustainability science",
+      "url": "https://lu.varbi.com/en/what:job/jobID:990918",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Project at Cranfield University: Harnessing Fungal Biology to Design Sustainable Food Packaging at University of Reading on FindAPhD.com",
+      "url": "https://www.findaphd.com/phds/project/project-at-cranfield-university-harnessing-fungal-biology-to-design-sustainable-food-packaging?p204042=",
+      "search_provider": "Tavily 1"
     },
     {
       "title": "23 Urban Studies jobs - Academic Positions",
-      "url": "https://academicpositions.com/fr/jobs/field/urban-studies?rs=07f6DwUAQCJ4&locale=en"
+      "url": "https://academicpositions.com/fr/jobs/field/urban-studies?rs=07f6DwUAQCJ4&locale=en",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "81 Social Science jobs - Academic Positions",
+      "url": "https://academicpositions.com/gb/jobs/field/social-science?page=2&rs=MWFvHRmOl61K",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "149 Business and Economics jobs - Academic Positions",
+      "url": "https://academicpositions.com/de/jobs/field/economics?page=3&rs=eLjK2P0llXJ6&locale=en",
+      "search_provider": "Tavily 1"
     },
     {
       "title": "PhD Research Fellowship - Academic Positions",
-      "url": "https://academicpositions.com/ad/oslo-school-of-architecture-and-design-aho/2026/phd-research-fellowship/256043"
-    },
-    {
-      "title": "Economic Policy and Political Economy MPhil/PhD 2027 | Study at UCL",
-      "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/economic-policy-and-political-economy-mphilphd"
-    },
-    {
-      "title": "2027 Choosing an I/O Psychology PhD for a Dissertation Using Employer Data: Access, Privacy and Supervision Questions | Research.com",
-      "url": "https://research.com/online-degrees/industrial-organizational-psychology/choosing-an-i-o-psychology-phd-for-a-dissertation-using-employer-data-access-privacy-and-supervision-questions"
-    },
-    {
-      "title": "Environmental Economics PhD Workshop 2026 - Monash Business School",
-      "url": "https://www.monash.edu/business/events/environmental-economics-phd-workshop-2026"
+      "url": "https://academicpositions.com/ad/oslo-school-of-architecture-and-design-aho/2026/phd-research-fellowship/256043",
+      "search_provider": "Tavily 1"
     },
     {
       "title": "Bringing sufficiency to the heart of the circular economy - UEF Research Center for Sustainable Circular Economy",
-      "url": "https://sites.uef.fi/cece/2026/12/04/bringing-sufficiency-to-the-heart-of-the-circular-economy"
+      "url": "https://sites.uef.fi/cece/2026/12/04/bringing-sufficiency-to-the-heart-of-the-circular-economy",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "HDR Scholarship - Caffeine protein and sugar interactions",
-      "url": "https://www.deakin.edu.au/study/fees-and-scholarships/scholarships/find-a-scholarship/hdr-scholarship-caffeine-protein-and-sugar-interactions"
+      "title": "PhD Scholarship associated with ARC FT260101373",
+      "url": "https://researchdegrees.uwa.edu.au/scholarships/1xx728/phd-scholarship-associated-with-arc-ft260101373",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Dalhousie University Killam Doctoral Scholarship 2027: $42,000 Award for PhD Study in Canada - NextGenScholarship",
-      "url": "https://nextgenscholarship.com/dalhousie-university-killam-doctoral-scholarship-2027-42000-award-for-phd-study-in-canada"
+      "title": "Record seven projects awarded through National Industry PhD Program / December 2026 / 2026 / News / The University of Newcastle, Australia",
+      "url": "https://www.newcastle.edu.au/news/2026/12/record-seven-projects-awarded-through-national-industry-phd-program",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Innovation, Management and Marketing | University of Stavanger | PhD Find",
-      "url": "https://www.phdfind.com/en/projects/3570"
+      "title": "Higher Degrees by Research Scholarships - Procedures | UniSC | University of the Sunshine Coast, Queensland, Australia",
+      "url": "https://www.unisc.edu.au/about/policies-and-procedures/higher-degrees-by-research-scholarships-procedures",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Latest PhD Projects, Programmes & Scholarships PhD Projects, Programmes & Scholarships - 10 December 2026",
-      "url": "https://www.findaphd.com/phds/latest/phd-research-projects/chemical-engineering/aston-university?73M7o2Sp10i0=&PP=10"
+      "title": "UNSW Scientia PhD Scholarship 2027 | Global Admissions",
+      "url": "https://www.globaladmissions.com/scholarship/unsw-scientia-phd-scholarship-2026",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Metasurface technologies for physical AI: machine learning-enabled nanophotonics for consumer electronics at University of Southampton on FindAPhD.com",
-      "url": "https://www.findaphd.com/phds/project/metasurface-technologies-for-physical-ai-machine-learning-enabled-nanophotonics-for-consumer-electronics?p199420="
+      "title": "PhD Scholarships in Canada for International Students",
+      "url": "https://csicentre.ca/phd-scholarships-canada-international-students",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Project at University of Surrey: RESET-GLP: Restoring Appetite Regulation Through Nutrition for Sustainable Weight Management During and After GLP-1 Therapy at University of Reading on FindAPhD.com",
-      "url": "https://www.findaphd.com/phds/project/project-at-university-of-surrey-reset-glp-restoring-appetite-regulation-through-nutrition-for-sustainable-weight-management-during-and-after-glp-1-therapy?p203922="
+      "title": "Phd Jobs Canada | AcademicJobs",
+      "url": "https://www.academicjobs.com/en-ca/phd-jobs",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Sep 2027 Start: Foundational Machine Learning and Artificial Intelligence - Continual Learning, Multi-Agent, and Efficient Systems at University of Edinburgh on FindAPhD.com",
-      "url": "https://www.findaphd.com/phds/project/sep-2027-start-foundational-machine-learning-and-artificial-intelligence-continual-learning-multi-agent-and-efficient-systems?p194127="
+      "title": "Fully Funded PhD in Public Policy: Yes, Unlike Most MPPs",
+      "url": "https://greenereduconsult.com/fully-funded-phd-in-public-policy",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Pierre Elliott Trudeau Foundation Doctoral Scholarship 2027",
-      "url": "https://www.globaladmissions.com/scholarship/pierre-elliott-trudeau-foundation-doctoral-scholarship-2026"
+      "title": "New PhD scheme powers research collaboration – University of Auckland",
+      "url": "https://www.auckland.ac.nz/en/news/2026/12/14/nz-wide-phd-scheme-powers-research-collaboration.html",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "IDRC Doctoral Research Awards",
-      "url": "https://admissionssupports.com/scholarships/idrc-doctoral-research-awards"
+      "title": "Otago PhD Computer Science & IT: Fees 2027 in ₹",
+      "url": "https://getcampusglobal.com/study-in-new-zealand/otago-phd-computer-science",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "University of Alberta Scholarships 2027 | Canada Master's & PhD Funding",
-      "url": "https://myadmissioncard.com/blog/https-myadmissioncard-com-blog-university-of-alberta-scholarships-2027"
+      "title": "PhD Programmes, Research Projects & Studentships in the UK & Europe",
+      "url": "https://www.findaphd.com",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "FindAPhD : UCL-Birkbeck MRC Doctoral Landscape Award Programme across 5 strategic themes at University College London",
-      "url": "https://www.findaphd.com/phds/program/ucl-birkbeck-mrc-doctoral-landscape-award-programme-across-5-strategic-themes?p2924="
+      "title": "sports engineering PhD Projects, Programmes & Scholarships - 31 PhDs Listed",
+      "url": "https://www.findaphd.com/phds?Keywords=sports+engineering",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "FindAPhD : NorthWestBio Fully Funded Doctoral Training Programme INTERNATIONAL Studentship 2027 at University of Glasgow",
-      "url": "https://www.findaphd.com/phds/program/northwestbio-fully-funded-doctoral-training-programme-international-studentship-2027?p7172="
+      "title": "Robert Lundberg - Art, Design and Architecture",
+      "url": "https://www.monash.edu/mada/our-people/robert-lundberg",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "1001 Non-Metal Organic Frameworks (N-MOFs) using Artificial Intelligence at University of Liverpool on FindAPhD.com",
-      "url": "https://www.findaphd.com/phds/project/1001-non-metal-organic-frameworks-n-mofs-using-artificial-intelligence?p204095="
+      "title": "ANU Fenner PhD Scholarship 2027 in Australia | Paid",
+      "url": "https://scholarshipunion.com/anu-fenner-phd-scholarship-2027-australia",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Agentic systems for materials discovery at University of Liverpool on FindAPhD.com",
-      "url": "https://www.findaphd.com/phds/project/agentic-systems-for-materials-discovery?p204092="
+      "title": "60 Master’s, PhD Scholarships and Fellowship Opportunities Currently Open - December 20, 2026. - Opportunity Desk",
+      "url": "https://opportunitydesk.org/2026/12/20/60-masters-phd-scholarships-and-fellowship-opportunities",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Fully Funded PhD: Computational Fluid Dynamics & Climate Applications at King Abdullah University of Science and Technology (KAUST) on FindAPhD.com",
-      "url": "https://www.findaphd.com/phds/project/fully-funded-phd-computational-fluid-dynamics-and-climate-applications?p200398="
+      "title": "fully funded phd in urban planning (2027)",
+      "url": "https://custommapposter.com/article/fully-funded-phd-in-urban-planning-2/2420",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Massey University across three cities and one very large distance classroom",
-      "url": "https://www.webtech360.com/detail/massey-university-2027-guide-99933036.html"
+      "title": "Funded PhD – Mental health through the menopause transition - HLSUOB26 at University of Bristol on FindAPhD.com",
+      "url": "https://www.findaphd.com/phds/project/funded-phd-mental-health-through-the-menopause-transition-hlsuob26?p200591=",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Outcomes for children and families when a parent experiences mental illness (2027) at University of Sussex on FindAPhD.com",
-      "url": "https://www.findaphd.com/phds/project/outcomes-for-children-and-families-when-a-parent-experiences-mental-illness-2027?p204061="
+      "title": "QUARTILES DLA: Landscape multi-‘omics approaches to identifying biomarkers for monitoring adaptive molecular diversity in the intertidal ecosystem engineer, the beadlet anemone (Actinia equina) at University of Aberdeen on FindAPhD.com",
+      "url": "https://www.findaphd.com/phds/project/quartiles-dla-landscape-multi-omics-approaches-to-identifying-biomarkers-for-monitoring-adaptive-molecular-diversity-in-the-intertidal-ecosystem-engineer-the-beadlet-anemone-actinia-equina?p200290=",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Computational Modelling of Biological Membranes and Barriers to Predict Drug Delivery into Tissues at University of Edinburgh on FindAPhD.com",
-      "url": "https://www.findaphd.com/phds/project/computational-modelling-of-biological-membranes-and-barriers-to-predict-drug-delivery-into-tissues?p204270="
-    },
-    {
-      "title": "Providing evidence of good supervision in your tenure dossier - University Affairs",
-      "url": "https://universityaffairs.ca/career-advice/providing-evidence-of-good-supervision-in-your-tenure-dossier"
-    },
-    {
-      "title": "Determining impacts of volcanic ash fall on arable agriculture at Lancaster University on FindAPhD.com",
-      "url": "https://www.findaphd.com/phds/project/determining-impacts-of-volcanic-ash-fall-on-arable-agriculture?p204113="
+      "title": "Latest PhDs - FindAPhD - 11 December 2026",
+      "url": "https://www.findaphd.com/phds/latest/department-of-physics-and-astronomy?80w330=",
+      "search_provider": "Tavily 1"
     },
     {
       "title": "Fully Funded PhD Scholarships in New Zealand 2027: 10 Food Systems Research Opportunities with a NZD $33,303 Annual Stipend - Global South Opportunities",
-      "url": "https://www.globalsouthopportunities.com/2026/12/06/phd-92"
+      "url": "https://www.globalsouthopportunities.com/2026/12/06/phd-92",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Dalhousie Killam Doctoral Scholarship 2027 (CAD 42,000)",
-      "url": "https://opportunitylab.net/dalhousie-killam-doctoral-scholarship-2027"
+      "title": "University of Alberta Scholarships 2027 | Canada Master's & PhD Funding",
+      "url": "https://myadmissioncard.com/blog/https-myadmissioncard-com-blog-university-of-alberta-scholarships-2027",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "University of Manitoba Graduate Fellowship 2027 in Canada: Fully Funded Master's and PhD Scholarships Worth Up to CAD $100,000 – Open to International Applicants - Global South Opportunities",
-      "url": "https://www.globalsouthopportunities.com/2026/12/11/manitoba-2"
-    },
-    {
-      "title": "AUT Doctoral Scholarship | PhD in New Zealand | ScholarMatch",
-      "url": "https://scholarmatch.me/scholarships/274"
-    },
-    {
-      "title": "Enabling Sustainable Catalysis for Fine Chemical and Commodity Synthesis at University of Bristol on FindAPhD.com",
-      "url": "https://www.findaphd.com/phds/project/enabling-sustainable-catalysis-for-fine-chemical-and-commodity-synthesis?p204120="
-    },
-    {
-      "title": "Phd Jobs Australia | AcademicJobs",
-      "url": "https://www.academicjobs.com/au/phd-jobs"
-    },
-    {
-      "title": "Australian Government RTP Stipend Scholarship: Unlocking Research Opportunities at ANU (2026)",
-      "url": "https://custommapposter.com/article/australian-government-rtp-stipend-scholarship-unlocking-research-opportunities-at-anu/12513"
+      "title": "Massey University across three cities and one very large distance classroom",
+      "url": "https://www.webtech360.com/detail/massey-university-2027-guide-99933036.html",
+      "search_provider": "Tavily 1"
     },
     {
       "title": "Scarce university jobs leave PhD students uncertain - University Affairs",
-      "url": "https://universityaffairs.ca/career-advice/scarce-university-jobs-leave-phd-students-uncertain"
+      "url": "https://universityaffairs.ca/career-advice/scarce-university-jobs-leave-phd-students-uncertain",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "PhD in New Zealand: Fees, Funding & Steps (2026) | ACATRIX",
-      "url": "https://acatrix.com/blog/how-to-apply-for-a-phd-in-new-zealand-as-an-international-student-2026"
+      "title": "Outcomes for children and families when a parent experiences mental illness (2027) at University of Sussex on FindAPhD.com",
+      "url": "https://www.findaphd.com/phds/project/outcomes-for-children-and-families-when-a-parent-experiences-mental-illness-2027?p204061=",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "augmented reality PhD Projects, Programmes & Scholarships - 18 PhDs Listed",
-      "url": "https://www.findaphd.com/phds?Keywords=augmented+reality"
+      "title": "FindAPhD : UCL-Birkbeck MRC Doctoral Landscape Award Programme across 5 strategic themes at University College London",
+      "url": "https://www.findaphd.com/phds/program/ucl-birkbeck-mrc-doctoral-landscape-award-programme-across-5-strategic-themes?p2924=",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Doctoral| Opportunities For Africans",
-      "url": "https://www.opportunitiesforafricans.com/category/scholarships/doctoral-scholarships"
+      "title": "Metasurface technologies for physical AI: machine learning-enabled nanophotonics for consumer electronics at University of Southampton on FindAPhD.com",
+      "url": "https://www.findaphd.com/phds/project/metasurface-technologies-for-physical-ai-machine-learning-enabled-nanophotonics-for-consumer-electronics?p199420=",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Fully Funded Scholarships in Canada for Indians 2027",
-      "url": "https://fundabroad.com/blogs/fully-funded-scholarships-canada-indian-students-2027"
+      "title": "PhD Studentship in Civil Engineering - Beyond the Shelter: Predicting Landslide Risk to Scotland’s Roads at Newcastle University on FindAPhD.com",
+      "url": "https://www.findaphd.com/phds/project/phd-studentship-in-energy-beyond-the-shelter-predicting-landslide-risk-to-scotland-s-roads?p203812=",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "Data-driven free energy simulations of protein–protein association to accelerate the discovery of PPI-modulating therapeutics at University of Edinburgh on FindAPhD.com",
-      "url": "https://www.findaphd.com/phds/project/data-driven-free-energy-simulations-of-protein-protein-association-to-accelerate-the-discovery-of-ppi-modulating-therapeutics?p203889="
+      "title": "Enabling Sustainable Catalysis for Fine Chemical and Commodity Synthesis at University of Bristol on FindAPhD.com",
+      "url": "https://www.findaphd.com/phds/project/enabling-sustainable-catalysis-for-fine-chemical-and-commodity-synthesis?p204120=",
+      "search_provider": "Tavily 1"
     },
     {
-      "title": "National Industry PhD Program - Department of Education, Australian Government",
-      "url": "https://www.education.gov.au/national-industry-phd-program"
+      "title": "environmental sustainability PhD Projects, Programmes & Scholarships - 293 PhDs Listed",
+      "url": "https://www.findaphd.com/phds?Keywords=environmental+sustainability",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Phd Jobs Australia | AcademicJobs",
+      "url": "https://www.academicjobs.com/au/phd-jobs",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "Democratising Biodiversity Monitoring Through AI-Enabled Citizen Science at University College London on FindAPhD.com",
+      "url": "https://www.findaphd.com/phds/project/democratising-biodiversity-monitoring-through-ai-enabled-citizen-science?p203450=",
+      "search_provider": "Tavily 1"
+    },
+    {
+      "title": "research assistant PhD Projects, Programmes & Scholarships - 75 PhDs Listed",
+      "url": "https://www.findaphd.com/phds?Keywords=research+assistant",
+      "search_provider": "Tavily 1"
     }
-  ]
+  ],
+  "new_count": 4
 }
