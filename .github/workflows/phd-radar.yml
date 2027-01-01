@@ -162,16 +162,9 @@ jobs:
             git commit -m "Update PhD radar results [skip ci]"
           fi
 
-          # Keep the local atlas asset available for the Pages artifact, but exclude it
-          # from the generated-results commit. Its runner-side content differs from HEAD;
-          # it is not part of the search results and must not block results synchronization.
-          echo "Atlas asset diff (kept local for Pages, not committed with results):"
-          git diff --stat -- atlas.js
-          git update-index --skip-worktree atlas.js
-
-          # Fail early if any other tracked or untracked changes remain.
-          if ! git diff --quiet -- . ':!atlas.js' || ! git diff --cached --quiet || [ -n "$(git ls-files --others --exclude-standard)" ]; then
-            echo "Unexpected working-tree changes remain after isolating atlas.js:"
+          # Fail early if any tracked or untracked changes remain.
+          if ! git diff --quiet || ! git diff --cached --quiet || [ -n "$(git ls-files --others --exclude-standard)" ]; then
+            echo "Unexpected working-tree changes remain:"
             git status --short
             exit 1
           fi
