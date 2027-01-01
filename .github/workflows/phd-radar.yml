@@ -162,37 +162,16 @@ jobs:
             git commit -m "Update PhD radar results [skip ci]"
           fi
 
-          # Only the explicitly staged result files belong in the results commit.
-          # This runner is disposable: discard all remaining script side effects,
-          # including tracked files changed by line-ending conversion (e.g. atlas.js).
-          echo "Resetting non-result working-tree changes before synchronization:"
-          git status --short
-          # Force a consistent LF checkout before checking for residual changes.
-          git config core.autocrlf false
-          git config core.eol lf
-          git reset --hard HEAD
-          git checkout-index --force -- atlas.js
+          # Keep the local atlas asset available for the Pages artifact, but exclude it
+          # from the generated-results commit. Its runner-side content differs from HEAD;
+          # it is not part of the search results and must not block results synchronization.
+          echo "Atlas asset diff (kept local for Pages, not committed with results):"
+          git diff --stat -- atlas.js
+          git update-index --skip-worktree atlas.js
 
-          # The only expected residual difference in atlas.js is line-ending conversion.
-          # Normalize it into the index, but refuse any real source-code change.
-          if git diff --ignore-space-at-eol --quiet HEAD -- atlas.js; then
-            git add --renormalize -- atlas.js
-            if ! git diff --cached --quiet HEAD -- atlas.js; then
-              echo "atlas.js differs from HEAD beyond line-ending normalization:"
-              git diff --cached -- atlas.js
-              exit 1
-            fi
-          else
-            echo "atlas.js contains a non-line-ending change; refusing to discard it:"
-            git diff -- atlas.js
-            exit 1
-          fi
-
-          git clean -fd
-
-          # Fail early with a clear diagnostic if the checkout is not clean.
-          if ! git diff --quiet || ! git diff --cached --quiet || [ -n "$(git ls-files --others --exclude-standard)" ]; then
-            echo "Working tree is still dirty after reset/clean:"
+          # Fail early if any other tracked or untracked changes remain.
+          if ! git diff --quiet -- . ':!atlas.js' || ! git diff --cached --quiet || [ -n "$(git ls-files --others --exclude-standard)" ]; then
+            echo "Unexpected working-tree changes remain after isolating atlas.js:"
             git status --short
             exit 1
           fi
