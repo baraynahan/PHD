@@ -37,7 +37,7 @@
     "url_grounded": true,
     "first_seen": "2026-11-22T14:01:54.305Z",
     "verification_status": "Verified",
-    "verification_checked_at": "2027-01-01T00:18:23.128Z",
+    "verification_checked_at": "2027-01-02T11:45:32.811Z",
     "verification_note": "HTTP 200; PhD/doctoral + vacancy signals present",
     "verification_url": "https://jobs.ethz.ch/job/view/JOPG_ethz_aeloET1t4I7y99lddS"
   },
@@ -79,7 +79,7 @@
     "url_grounded": true,
     "first_seen": "2026-11-28T13:33:15.889Z",
     "verification_status": "Not verified",
-    "verification_checked_at": "2027-01-01T00:18:23.156Z",
+    "verification_checked_at": "2027-01-02T11:45:32.812Z",
     "verification_note": "HTTP 403",
     "verification_url": "https://academicpositions.com/fr/jobs/position/phd/field/design-history"
   },
@@ -121,7 +121,7 @@
     "url_grounded": true,
     "first_seen": "2026-12-05T13:44:50.483Z",
     "verification_status": "Not verified",
-    "verification_checked_at": "2027-01-01T00:18:23.156Z",
+    "verification_checked_at": "2027-01-02T11:45:32.812Z",
     "verification_note": "HTTP 403",
     "verification_url": "https://academicpositions.com/ad/hasselt-university/2026/phd-student-integrated-modelling-and-participatory-design-for-farmer-centred-agrivoltaic-systems/255826"
   },
@@ -163,7 +163,7 @@
     "url_grounded": true,
     "first_seen": "2026-12-05T13:44:50.484Z",
     "verification_status": "Verified",
-    "verification_checked_at": "2027-01-01T00:18:23.157Z",
+    "verification_checked_at": "2027-01-02T11:45:32.813Z",
     "verification_note": "HTTP 200; PhD/doctoral + vacancy signals present",
     "verification_url": "https://www.phdfind.com/en/projects/2715"
   },
@@ -205,7 +205,7 @@
     "url_grounded": true,
     "first_seen": "2026-12-19T10:19:23.403Z",
     "verification_status": "Not verified",
-    "verification_checked_at": "2027-01-01T00:18:23.157Z",
+    "verification_checked_at": "2027-01-02T11:45:32.813Z",
     "verification_note": "HTTP 403",
     "verification_url": "https://academicpositions.com/es/jobs/field/design-mf/country/switzerland"
   },
@@ -247,7 +247,7 @@
     "url_grounded": true,
     "first_seen": "2026-12-12T20:03:43.529Z",
     "verification_status": "Not verified",
-    "verification_checked_at": "2027-01-01T00:18:23.846Z",
+    "verification_checked_at": "2027-01-02T11:45:33.577Z",
     "verification_note": "HTTP 403",
     "verification_url": "https://academicpositions.com/ad/chalmers-university-of-technology/2026/doctoral-student-in-innovation-and-transition-studies-with-a-focus-on-the-political-dynamics-of-multi-system-interactions/256064"
   },
@@ -289,7 +289,7 @@
     "url_grounded": true,
     "first_seen": "2026-12-17T18:59:52.684Z",
     "verification_status": "Verified",
-    "verification_checked_at": "2027-01-01T00:18:23.847Z",
+    "verification_checked_at": "2027-01-02T11:45:33.578Z",
     "verification_note": "HTTP 200; PhD/doctoral + vacancy signals present",
     "verification_url": "https://www.globalsouthopportunities.com/2026/12/06/phd-92"
   },
@@ -331,7 +331,7 @@
     "url_grounded": true,
     "first_seen": "2026-12-17T18:59:52.683Z",
     "verification_status": "Verified",
-    "verification_checked_at": "2027-01-01T00:18:23.848Z",
+    "verification_checked_at": "2027-01-02T11:45:33.579Z",
     "verification_note": "HTTP 200; PhD/doctoral + vacancy signals present",
     "verification_url": "https://lu.varbi.com/en/what:job/jobID:997539"
   },
@@ -373,7 +373,7 @@
     "url_grounded": true,
     "first_seen": "2026-12-26T11:17:54.897Z",
     "verification_status": "Verified",
-    "verification_checked_at": "2027-01-01T00:18:23.849Z",
+    "verification_checked_at": "2027-01-02T11:45:33.580Z",
     "verification_note": "HTTP 200; PhD/doctoral + vacancy signals present",
     "verification_url": "https://phdfinder.com/2026/12/04/sweden-phd-position-in-circular-economy-policy-at-lund-university"
   },
@@ -415,7 +415,7 @@
     "url_grounded": true,
     "first_seen": "2026-12-17T18:59:52.684Z",
     "verification_status": "Verified",
-    "verification_checked_at": "2027-01-01T00:39:19.369Z",
+    "verification_checked_at": "2027-01-02T11:45:33.580Z",
     "verification_note": "HTTP 200; PhD/doctoral + vacancy signals present",
     "verification_url": "https://www.academictransfer.com/en/jobs/366241/phd-governing-just-energy-transitions-in-africas-peri-urban-settlements"
   },
@@ -457,7 +457,7 @@
     "url_grounded": true,
     "first_seen": "2026-12-12T20:03:43.529Z",
     "verification_status": "Verified",
-    "verification_checked_at": "2027-01-01T00:18:23.851Z",
+    "verification_checked_at": "2027-01-02T11:45:34.782Z",
     "verification_note": "HTTP 200; PhD/doctoral + vacancy signals present",
     "verification_url": "https://www.ceu.edu/news/2026-10/special-call-phd-position-demand-side-focused-urban-energy-decarbonization-modelling"
   },
@@ -499,9 +499,51 @@
     "url_grounded": true,
     "first_seen": "2026-12-17T18:59:52.683Z",
     "verification_status": "Verified",
-    "verification_checked_at": "2027-01-01T00:18:25.037Z",
+    "verification_checked_at": "2027-01-02T11:45:34.783Z",
     "verification_note": "HTTP 200; PhD/doctoral + vacancy signals present",
     "verification_url": "https://jobs.ffwd.org/companies/immigration-policy-lab/jobs/102720880-doctoral-position-in-housing-urban-politics-and-public-policy"
+  },
+  {
+    "title": "Doctoral Candidate Socio‑technical decision‑making to build resilience of housing and settlements",
+    "university": "University of Twente",
+    "university_confidence": "source",
+    "country": "Netherlands",
+    "city": "Enschede",
+    "url": "https://www.academictransfer.com/nl/jobs/366483/doctoral-candidate-socio-technical-decision-making-to-build-resilience-of-housing-and-settlements",
+    "deadline": "2027-01-23",
+    "deadline_type": "dated",
+    "start_date": "2027-08-01",
+    "geo_tier": 1,
+    "score_basis": "ai",
+    "funding": "salary",
+    "overall_score": 68,
+    "fit_score": 52,
+    "tier": "possible",
+    "topic_fit": 15,
+    "politics_fit": 12,
+    "design_fit": 10,
+    "methods_fit": 15,
+    "funding_quality": 18,
+    "why_it_matches": "Examines socio‑technical decision‑making for resilient housing, matching the candidate’s interest in sustainable consumption systems and social transformation.",
+    "original_text": "Voor kandidaten Voor werkgevers Voor leden AcademicTransfer nl Doctoral Candidate Socio-technical decision-making to build resilience of housing and settlements Deadline 23 Jan ’27 Published 15 Dec ’26 Vacancy ID 2693 Apply now 21 days remaining Opslaan Research fields Architecture; Sociology Job types PhD Education level Higher professional education Weekly hours 40 hours per week Salary indication €3204—€4051 per month Location Drienerlolaan 5, 7522NB, Enschede View on Google Maps Job description About the position The University of Twente, Faculty ITC, wishes to increase the number of women in the faculty to have a more balanced staff profile. During all phases of the selection process, we will therefore prioritize selecting women who fit the profile. Your challenge Do you want to find out how households in low- and middle-income countries rebuild their homes and livelihoods after being hit by severe hazards when formal assistance does not reach them though needed? Then join our team to explore what makes a difference! This project answers the call for more robust evidence about the self-recovery decisions of hazard-affected households and the wider impact of housing reconstruction on their livelihoods. Recovery is usually assessed through technical or financial lenses (structural safety, cost, speed), overlooking how housing reconstruction intersects with wider sustainable livelihoods (human, natural, financial,  … lets. It is expected that you_ _spend about 20% of your time engaging with teaching or department duties (this can also include advising MSc students or working with the supervisors on associated research activities). Requirements An MSc in disaster or crisis management, communication science, architecture and planning, behavioural scienc … he strategic agenda Full-time position for four years with a qualifier after 6 – 9 months A professional and personal development programme within Twente Graduate School Gross monthly salary of € 3,204.00 in the first year, which increases to € 4,051.00 in the fourth year A holiday allowance of 8% of the gross annual salary and a year-end … ions about working and living in the Netherlands, please consult the official website of the Dutch Government or the Expat Center East Netherlands website. The projected start date for this position will be in August 2027. High Tech and Human Touch Join the university of technology that puts people first. Create new possibilities for your",
+    "strategic_fit": "",
+    "why_it_is_not_perfect": "",
+    "supervisor": "",
+    "classification": "",
+    "research_area": "Socio‑technical decision‑making, housing resilience, sustainable livelihoods",
+    "application_language": "English",
+    "ielts_requirement": "Not specified on official university website",
+    "ielts_source_url": "",
+    "first_run_id": "cb6b1e23-5c56-4775-ab10-a123eaf5b544",
+    "search_provider": "Tavily 1",
+    "ai_provider": "Groq",
+    "ai_model": "openai/gpt-oss-120b",
+    "url_grounded": true,
+    "first_seen": "2027-01-02T11:43:45.299Z",
+    "verification_status": "Verified",
+    "verification_checked_at": "2027-01-02T11:45:34.783Z",
+    "verification_note": "HTTP 200; PhD/doctoral + vacancy signals present",
+    "verification_url": "https://www.academictransfer.com/nl/jobs/366483/doctoral-candidate-socio-technical-decision-making-to-build-resilience-of-housing-and-settlements"
   },
   {
     "title": "PhD in Sustainable Management – Commons and Grand Challenges",
@@ -541,7 +583,7 @@
     "url_grounded": true,
     "first_seen": "2026-12-19T10:19:23.402Z",
     "verification_status": "Not verified",
-    "verification_checked_at": "2027-01-01T00:18:25.038Z",
+    "verification_checked_at": "2027-01-02T11:45:34.784Z",
     "verification_note": "HTTP 403",
     "verification_url": "https://academicpositions.com/fi/jobs/position/phd?page=7&rs=R9g8k998dwhv&locale=en"
   },
@@ -583,7 +625,7 @@
     "url_grounded": true,
     "first_seen": "2027-01-01T00:35:45.924Z",
     "verification_status": "Verified",
-    "verification_checked_at": "2027-01-01T00:39:20.438Z",
+    "verification_checked_at": "2027-01-02T11:45:34.784Z",
     "verification_note": "HTTP 200; PhD/doctoral + vacancy signals present",
     "verification_url": "https://www.phdfind.com/en/projects/4397"
   },
@@ -625,7 +667,7 @@
     "url_grounded": true,
     "first_seen": "2027-01-01T00:36:13.079Z",
     "verification_status": "Verified",
-    "verification_checked_at": "2027-01-01T00:39:20.439Z",
+    "verification_checked_at": "2027-01-02T11:45:35.595Z",
     "verification_note": "HTTP 200; PhD/doctoral + vacancy signals present",
     "verification_url": "https://www.phdfind.com/en/projects/4056"
   },
@@ -667,7 +709,7 @@
     "url_grounded": true,
     "first_seen": "2026-11-22T15:09:26.698Z",
     "verification_status": "Verified",
-    "verification_checked_at": "2027-01-01T00:18:25.038Z",
+    "verification_checked_at": "2027-01-02T11:45:35.595Z",
     "verification_note": "HTTP 200; PhD/doctoral + vacancy signals present",
     "verification_url": "https://bebee.com/fi/jobs/junior-researcher-1-funded-phd-position-arctic-transitions-energy-and-climate-governance-horizons-in--t7xk-868357209"
   },
@@ -709,7 +751,7 @@
     "url_grounded": true,
     "first_seen": "2026-12-05T13:44:50.484Z",
     "verification_status": "Not verified",
-    "verification_checked_at": "2027-01-01T00:18:25.039Z",
+    "verification_checked_at": "2027-01-02T11:45:35.596Z",
     "verification_note": "HTTP 403",
     "verification_url": "https://academicpositions.com/ad/university-of-antwerp/2026/phd-researcher-human-factors-and-service-design-for-operational-readiness/255170"
   },
@@ -751,7 +793,7 @@
     "url_grounded": true,
     "first_seen": "2026-12-12T20:03:43.529Z",
     "verification_status": "Verified",
-    "verification_checked_at": "2027-01-01T00:18:25.039Z",
+    "verification_checked_at": "2027-01-02T11:45:35.597Z",
     "verification_note": "HTTP 200; PhD/doctoral + vacancy signals present",
     "verification_url": "https://www.kuleuven.be/personeel/jobsite/jobs/60789281"
   },
@@ -793,7 +835,7 @@
     "url_grounded": true,
     "first_seen": "2027-01-01T00:36:40.085Z",
     "verification_status": "Verified",
-    "verification_checked_at": "2027-01-01T00:39:21.145Z",
+    "verification_checked_at": "2027-01-02T11:45:35.597Z",
     "verification_note": "HTTP 200; PhD/doctoral + vacancy signals present",
     "verification_url": "https://www.academictransfer.com/en/jobs/366455/phd-position-critical-raw-materials-energy-law-and-the-green-transition"
   },
@@ -835,7 +877,7 @@
     "url_grounded": true,
     "first_seen": "2026-12-19T10:19:23.403Z",
     "verification_status": "Verified",
-    "verification_checked_at": "2027-01-01T00:18:25.977Z",
+    "verification_checked_at": "2027-01-02T11:45:36.394Z",
     "verification_note": "HTTP 200; PhD/doctoral + vacancy signals present",
     "verification_url": "https://www.sciencespo.fr/ecole-droit/en/news/phd-position-the-greening-of-the-ecb"
   },
@@ -877,7 +919,7 @@
     "url_grounded": true,
     "first_seen": "2026-11-22T14:28:17.337Z",
     "verification_status": "Not verified",
-    "verification_checked_at": "2027-01-01T00:18:25.977Z",
+    "verification_checked_at": "2027-01-02T11:45:36.395Z",
     "verification_note": "HTTP 403",
     "verification_url": "https://www.newcastle.edu.au/study/research/phd-scholarships/phd-scholarships/community-powered-cities-unlocking-local-renewable-energy-in-greater-newcastle-to-deliver-a-more-affordable-resilient-and-sustainable-future"
   },
@@ -919,7 +961,7 @@
     "url_grounded": true,
     "first_seen": "2026-12-12T20:03:43.529Z",
     "verification_status": "Verified",
-    "verification_checked_at": "2027-01-01T00:18:25.978Z",
+    "verification_checked_at": "2027-01-02T11:45:36.396Z",
     "verification_note": "HTTP 200; PhD/doctoral + vacancy signals present",
     "verification_url": "https://www.finn.no/job/ad/482239545"
   },
@@ -961,7 +1003,7 @@
     "url_grounded": true,
     "first_seen": "2027-01-01T00:36:40.085Z",
     "verification_status": "Verified",
-    "verification_checked_at": "2027-01-01T00:39:21.840Z",
+    "verification_checked_at": "2027-01-02T11:45:36.396Z",
     "verification_note": "HTTP 200; PhD/doctoral + vacancy signals present",
     "verification_url": "https://www.academictransfer.com/en/jobs/366442/3-phd-positions-the-law-of-economic-statecraft-in-the-eu-erc-project"
   },
@@ -1003,7 +1045,7 @@
     "url_grounded": true,
     "first_seen": "2026-12-05T13:44:50.484Z",
     "verification_status": "Verified",
-    "verification_checked_at": "2027-01-01T00:18:25.978Z",
+    "verification_checked_at": "2027-01-02T11:45:36.396Z",
     "verification_note": "HTTP 200; PhD/doctoral + vacancy signals present",
     "verification_url": "https://www.rmit.edu.au/scholarships/research/phd-scholarship-in-creative-education-for-the-rmit-acmi-young-creators-lab"
   },
@@ -1045,7 +1087,7 @@
     "url_grounded": true,
     "first_seen": "2026-12-19T10:19:23.403Z",
     "verification_status": "Verified",
-    "verification_checked_at": "2027-01-01T00:18:27.809Z",
+    "verification_checked_at": "2027-01-02T11:45:37.993Z",
     "verification_note": "HTTP 200; PhD/doctoral + vacancy signals present",
     "verification_url": "https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=981833"
   },
@@ -1087,7 +1129,7 @@
     "url_grounded": true,
     "first_seen": "2026-12-17T18:59:52.684Z",
     "verification_status": "Not verified",
-    "verification_checked_at": "2027-01-01T00:18:27.810Z",
+    "verification_checked_at": "2027-01-02T11:45:37.993Z",
     "verification_note": "HTTP 403",
     "verification_url": "https://www.findaphd.com/phds/project/fairness-acceptability-and-behavioural-responses-to-climate-policies-in-agriculture-and-forestry?p203103="
   }
